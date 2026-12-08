@@ -20,6 +20,7 @@ import { greeting, longDate } from "@/lib/format";
 // TT-03 — the personal landing page every user sees on login. This app is
 // staff-only, so there's no company-wide Admin card here at all — just the
 // caller's own tasks.
+// dashboard
 export default function DashboardPage() {
   const { user } = useAuth();
   // No staff-scoped summary endpoint exists (GET /admin/summary is
